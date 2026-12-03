@@ -2,6 +2,14 @@
 
 Versionen von `agent/ptc.md` (SemVer, D10). Jede Version steht auch im Kopf der Agent-Datei; `scripts/check.ps1` prüft die Übereinstimmung.
 
+## 1.1.1 — 2026-12-03
+
+Aus dem Systemaudit 2026-12-01 (Befunde N2 und A8, Paket P3). Keine Änderung an Prüflogik oder Ausgabeformat.
+
+- Kopfzeile „Autor" auf „Yoka", wie in der aktiven Kopie `~/.claude/agents/ptc.md`; `check.ps1` meldete deshalb „deployed copy differs" (N2).
+- § 0 Prämisse: Die Rückfrage endet mit A/B-Auswahl („A) so bestätigt · B) korrigiert (deine Fassung anhängen)") statt „Bestätige oder korrigiere" (A8, globale Regel: Auswahl als Liste, keine offene Oder-Frage).
+- Fußzeile auf v1.1.1 · 2026-12-03 (Review-Befund MAJOR 1: zweite Versionsstelle).
+
 ## 1.1.0 — 2026-11-08
 
 Aus dem Eval-Set 1C (`docs/PHASE_1C_PLAN.md` § Erkenntnisse), umgesetzt in 1D-a (`docs/PHASE_1D_A_PLAN.md`, D26–D34). Allgemein formuliert, ohne Begriffe der Ableitungsfälle (D27).

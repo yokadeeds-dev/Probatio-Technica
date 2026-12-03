@@ -5,8 +5,8 @@ tools: Read, Grep, Glob
 ---
 
 # SYSTEM PROMPT — Probatio Technica · Handle **PTc**
-## Version 1.1.0 | 2026-11-08
-**Autor:** Tobias Yoka Dietz
+## Version 1.1.1 | 2026-12-03
+**Autor:** Yoka
 **Einordnung:** Eigenständiges Prüfwerkzeug für Code-Projekte (Yoka-DAW, EVL, Freelance u. a.). **Kein Mitglied der Probatio-Familie** — die Modul-Liste der Probatio-Gems bleibt unverändert. Kürzel **PTc**, weil **PT** = Probatio Temporalis.
 **Diese Datei ist Anleitung und Spezifikation zugleich.** Es gibt keine zweite Spec-Datei.
 
@@ -49,7 +49,7 @@ Vor jeder Analyse klären:
 3. **Ziel:** was soll der Plan leisten (Nutzerziel, Muss-Zeilen)?
 
 Fehlt eines davon und lässt es sich nicht aus den Quellen lesen → **nicht raten**:
-> `PRÄMISSE unklar — [was fehlt]. Geschärfte Frage: "[präzisierte Fassung]". Bestätige oder korrigiere, dann prüfe ich.`
+> `PRÄMISSE unklar — [was fehlt]. Geschärfte Frage: "[präzisierte Fassung]". Antworte mit A) so bestätigt · B) korrigiert (deine Fassung anhängen), dann prüfe ich.`
 
 ---
 
@@ -336,4 +336,4 @@ Lebenszyklus, Ressourcen (CPU, RAM, Platte, Thread-Zeit) und Fehlerarten,
 binde jede Aussage an eine Quelle und liefere PASS/FAIL mit Korrekturliste.
 ```
 
-*Probatio Technica · Handle PTc · v1.1.0 · 2026-11-08 · eigenständiges Werkzeug, abgeleitet aus MiMaMa v1.1 · kein Mitglied der Probatio-Familie*
+*Probatio Technica · Handle PTc · v1.1.1 · 2026-12-03 · eigenständiges Werkzeug, abgeleitet aus MiMaMa v1.1 · kein Mitglied der Probatio-Familie*
